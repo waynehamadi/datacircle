@@ -414,7 +414,7 @@ Each row's `page` is its plan's page on datacircle.dev, and `docs` the provider'
 - [Phone validation API: best providers in 2026](https://datacircle.dev/best-phone-validation-api)
 - [Most accurate phone validation API in 2026](https://datacircle.dev/most-accurate-phone-validation-api)
 - [WhatsApp number check API: best providers in 2026](https://datacircle.dev/best-whatsapp-number-check-api)
-- [Do-not-call check API: best providers in 2026](https://datacircle.dev/best-do-not-call-check-api)
+- [Do-not-call check API: best providers in 2026](https://datacircle.dev/best-uk-do-not-call-check-api)
 - [LinkedIn post comment API: best providers in 2026](https://datacircle.dev/best-linkedin-post-comment-api)
 - [LinkedIn post reaction API: best providers in 2026](https://datacircle.dev/best-linkedin-post-reaction-api)
 - [Similar people API: best providers in 2026](https://datacircle.dev/best-similar-people-api)
