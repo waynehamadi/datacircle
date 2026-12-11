@@ -1,5 +1,7 @@
 # Datacircle
 
+> **datacircle is now [infracircle.dev](https://infracircle.dev): find the best bare metal servers.** Its MCP server is open, with no key: `https://infracircle.dev/mcp` ([waynehamadi/infracircle-mcp](https://github.com/waynehamadi/infracircle-mcp)). What follows is the old datacircle, kept as it was.
+
 Find the best GTM APIs
 
 We benchmark all the GTM APIs and we put the results on our website.
